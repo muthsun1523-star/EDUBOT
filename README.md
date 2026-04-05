@@ -41,20 +41,4 @@ EDUBOT sits at the intersection of:
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-https://github.com/user-attachments/assets/4c9a3574-0f46-4877-9c10-0760ac06b803
-
 https://github.com/user-attachments/assets/53b1ed99-cabb-4726-8e7d-838a97d3c325
